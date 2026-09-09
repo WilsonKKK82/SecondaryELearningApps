@@ -1,0 +1,592 @@
+{
+  "generated_at": "2026-08-22T13:23:28.576262+00:00",
+  "results": [
+    {
+      "test_number": 1,
+      "input_query": "Explain Pythagoras theorem",
+      "has_image": false,
+      "expected": {
+        "status": "success",
+        "mode": "concept_explanation",
+        "image_used": false
+      },
+      "actual": {
+        "status": "success",
+        "mode": "concept_explanation",
+        "image_used": false
+      },
+      "checks": {
+        "status": true,
+        "mode": true,
+        "image_used": true,
+        "contains_teaching_content": true
+      },
+      "pipeline_output": {
+        "status": "success",
+        "query": "Explain Pythagoras theorem",
+        "stages": {
+          "basic_validation": {
+            "valid": true,
+            "query": "Explain Pythagoras theorem",
+            "errors": []
+          },
+          "math_intent": {
+            "valid": true,
+            "allowed": true,
+            "category": "math_concept",
+            "confidence": 1.0,
+            "reason": "Geometry concept.",
+            "detected_topic": "Geometry",
+            "raw_model_response": "{\"allowed\": true, \"category\": \"math_concept\", \"confidence\": 1, \"reason\": \"Geometry concept.\", \"detected_topic\": \"Geometry\"}",
+            "errors": []
+          },
+          "image_relevance": {
+            "has_image": false,
+            "query_references_image": false,
+            "image_related_to_query": false,
+            "image_summary": "",
+            "decision": "ignore_image",
+            "reason": "No image was uploaded."
+          },
+          "query_rewrite": {
+            "valid": true,
+            "original_query": "Explain Pythagoras theorem",
+            "rewritten_query": "Explain Pythagoras theorem",
+            "detected_topic": "Geometry",
+            "difficulty": "easy",
+            "errors": []
+          },
+          "answer_generation": {
+            "valid": true,
+            "answer": "## What the theorem is\nThe Pythagorean theorem applies to a right-angled triangle.\n\n## Formula\n$$a^2 + b^2 = c^2$$\n\nHere, $a$ and $b$ are the two shorter legs, while $c$ is the hypotenuse opposite the $90^\\circ$ angle.\n\nIt can be used when a triangle has a right angle and two side lengths are known. For example, if $a=3$ and $b=4$, then $c^2=3^2+4^2=25$, so $c=5$.\n\n**Summary:** In a right-angled triangle, the squares of the legs add to the square of the hypotenuse.",
+            "errors": []
+          },
+          "answer_quality": {
+            "valid": true,
+            "is_acceptable": true,
+            "issues": [],
+            "suggested_fix": ""
+          }
+        },
+        "answer": "## What the theorem is\nThe Pythagorean theorem applies to a right-angled triangle.\n\n## Formula\n$$a^2 + b^2 = c^2$$\n\nHere, $a$ and $b$ are the two shorter legs, while $c$ is the hypotenuse opposite the $90^\\circ$ angle.\n\nIt can be used when a triangle has a right angle and two side lengths are known. For example, if $a=3$ and $b=4$, then $c^2=3^2+4^2=25$, so $c=5$.\n\n**Summary:** In a right-angled triangle, the squares of the legs add to the square of the hypotenuse.",
+        "errors": [],
+        "mode": "concept_explanation",
+        "image_usage": {
+          "used": false,
+          "reason": "The uploaded image was not used because it does not appear necessary for this text question.",
+          "mode": "concept_explanation"
+        },
+        "detected_topic": "Geometry",
+        "difficulty": "easy"
+      },
+      "image_relevance": {
+        "has_image": false,
+        "query_references_image": false,
+        "image_related_to_query": false,
+        "image_summary": "",
+        "decision": "ignore_image",
+        "reason": "No image was uploaded."
+      },
+      "image_usage": {
+        "used": false,
+        "reason": "The uploaded image was not used because it does not appear necessary for this text question.",
+        "mode": "concept_explanation"
+      },
+      "answer": "## What the theorem is\nThe Pythagorean theorem applies to a right-angled triangle.\n\n## Formula\n$$a^2 + b^2 = c^2$$\n\nHere, $a$ and $b$ are the two shorter legs, while $c$ is the hypotenuse opposite the $90^\\circ$ angle.\n\nIt can be used when a triangle has a right angle and two side lengths are known. For example, if $a=3$ and $b=4$, then $c^2=3^2+4^2=25$, so $c=5$.\n\n**Summary:** In a right-angled triangle, the squares of the legs add to the square of the hypotenuse.",
+      "errors": [],
+      "timestamp": "2026-08-22T13:23:28.576262+00:00"
+    },
+    {
+      "test_number": 2,
+      "input_query": "Solve 2x + 5 = 15",
+      "has_image": false,
+      "expected": {
+        "status": "success",
+        "mode": "text_math_tutor",
+        "image_used": false
+      },
+      "actual": {
+        "status": "success",
+        "mode": "text_math_tutor",
+        "image_used": false
+      },
+      "checks": {
+        "status": true,
+        "mode": true,
+        "image_used": true,
+        "answer_contains_x_equals_5": true
+      },
+      "pipeline_output": {
+        "status": "success",
+        "query": "Solve 2x + 5 = 15",
+        "stages": {
+          "basic_validation": {
+            "valid": true,
+            "query": "Solve 2x + 5 = 15",
+            "errors": []
+          },
+          "math_intent": {
+            "valid": true,
+            "allowed": true,
+            "category": "math_question",
+            "confidence": 1.0,
+            "reason": "Mathematics problem.",
+            "detected_topic": "Algebra",
+            "raw_model_response": "{\"allowed\": true, \"category\": \"math_question\", \"confidence\": 1, \"reason\": \"Mathematics problem.\", \"detected_topic\": \"Algebra\"}",
+            "errors": []
+          },
+          "image_relevance": {
+            "has_image": false,
+            "query_references_image": false,
+            "image_related_to_query": false,
+            "image_summary": "",
+            "decision": "ignore_image",
+            "reason": "No image was uploaded."
+          },
+          "query_rewrite": {
+            "valid": true,
+            "original_query": "Solve 2x + 5 = 15",
+            "rewritten_query": "Solve 2x + 5 = 15",
+            "detected_topic": "Algebra",
+            "difficulty": "easy",
+            "errors": []
+          },
+          "answer_generation": {
+            "valid": true,
+            "answer": "1. Subtract 5: $2x=10$. 2. Divide by 2. **Final answer:** $x = 5$.",
+            "errors": []
+          },
+          "answer_quality": {
+            "valid": true,
+            "is_acceptable": true,
+            "issues": [],
+            "suggested_fix": ""
+          }
+        },
+        "answer": "1. Subtract 5: $2x=10$. 2. Divide by 2. **Final answer:** $x = 5$.",
+        "errors": [],
+        "mode": "text_math_tutor",
+        "image_usage": {
+          "used": false,
+          "reason": "The uploaded image was not used because it does not appear necessary for this text question.",
+          "mode": "text_math_tutor"
+        },
+        "detected_topic": "Algebra",
+        "difficulty": "easy"
+      },
+      "image_relevance": {
+        "has_image": false,
+        "query_references_image": false,
+        "image_related_to_query": false,
+        "image_summary": "",
+        "decision": "ignore_image",
+        "reason": "No image was uploaded."
+      },
+      "image_usage": {
+        "used": false,
+        "reason": "The uploaded image was not used because it does not appear necessary for this text question.",
+        "mode": "text_math_tutor"
+      },
+      "answer": "1. Subtract 5: $2x=10$. 2. Divide by 2. **Final answer:** $x = 5$.",
+      "errors": [],
+      "timestamp": "2026-08-22T13:23:28.576262+00:00"
+    },
+    {
+      "test_number": 3,
+      "input_query": "Explain Pythagoras theorem",
+      "has_image": true,
+      "expected": {
+        "status": "success",
+        "mode": "concept_explanation",
+        "image_used": false
+      },
+      "actual": {
+        "status": "success",
+        "mode": "concept_explanation",
+        "image_used": false
+      },
+      "checks": {
+        "status": true,
+        "mode": true,
+        "image_used": true,
+        "mentions_image_not_used": true,
+        "contains_teaching_content": true
+      },
+      "pipeline_output": {
+        "status": "success",
+        "query": "Explain Pythagoras theorem",
+        "stages": {
+          "basic_validation": {
+            "valid": true,
+            "query": "Explain Pythagoras theorem",
+            "errors": []
+          },
+          "math_intent": {
+            "valid": true,
+            "allowed": true,
+            "category": "math_concept",
+            "confidence": 1.0,
+            "reason": "Geometry concept.",
+            "detected_topic": "Geometry",
+            "raw_model_response": "{\"allowed\": true, \"category\": \"math_concept\", \"confidence\": 1, \"reason\": \"Geometry concept.\", \"detected_topic\": \"Geometry\"}",
+            "errors": []
+          },
+          "image_relevance": {
+            "has_image": true,
+            "query_references_image": false,
+            "image_related_to_query": false,
+            "image_summary": "An unrelated landscape.",
+            "decision": "ignore_image",
+            "reason": "The image is unrelated to this concept explanation."
+          },
+          "query_rewrite": {
+            "valid": true,
+            "original_query": "Explain Pythagoras theorem",
+            "rewritten_query": "Explain Pythagoras theorem",
+            "detected_topic": "Geometry",
+            "difficulty": "easy",
+            "errors": []
+          },
+          "answer_generation": {
+            "valid": true,
+            "answer": "## What the theorem is\nThe Pythagorean theorem applies to a right-angled triangle.\n\n## Formula\n$$a^2 + b^2 = c^2$$\n\nHere, $a$ and $b$ are the two shorter legs, while $c$ is the hypotenuse opposite the $90^\\circ$ angle.\n\nIt can be used when a triangle has a right angle and two side lengths are known. For example, if $a=3$ and $b=4$, then $c^2=3^2+4^2=25$, so $c=5$.\n\n**Summary:** In a right-angled triangle, the squares of the legs add to the square of the hypotenuse.",
+            "errors": []
+          },
+          "answer_quality": {
+            "valid": true,
+            "is_acceptable": true,
+            "issues": [],
+            "suggested_fix": ""
+          }
+        },
+        "answer": "## What the theorem is\nThe Pythagorean theorem applies to a right-angled triangle.\n\n## Formula\n$$a^2 + b^2 = c^2$$\n\nHere, $a$ and $b$ are the two shorter legs, while $c$ is the hypotenuse opposite the $90^\\circ$ angle.\n\nIt can be used when a triangle has a right angle and two side lengths are known. For example, if $a=3$ and $b=4$, then $c^2=3^2+4^2=25$, so $c=5$.\n\n**Summary:** In a right-angled triangle, the squares of the legs add to the square of the hypotenuse.\n\n**Note:** The uploaded image was not used because it does not appear necessary for this concept question.",
+        "errors": [],
+        "mode": "concept_explanation",
+        "image_usage": {
+          "used": false,
+          "reason": "The uploaded image was not used because it does not appear necessary for this text question.",
+          "mode": "concept_explanation"
+        },
+        "detected_topic": "Geometry",
+        "difficulty": "easy"
+      },
+      "image_relevance": {
+        "has_image": true,
+        "query_references_image": false,
+        "image_related_to_query": false,
+        "image_summary": "An unrelated landscape.",
+        "decision": "ignore_image",
+        "reason": "The image is unrelated to this concept explanation."
+      },
+      "image_usage": {
+        "used": false,
+        "reason": "The uploaded image was not used because it does not appear necessary for this text question.",
+        "mode": "concept_explanation"
+      },
+      "answer": "## What the theorem is\nThe Pythagorean theorem applies to a right-angled triangle.\n\n## Formula\n$$a^2 + b^2 = c^2$$\n\nHere, $a$ and $b$ are the two shorter legs, while $c$ is the hypotenuse opposite the $90^\\circ$ angle.\n\nIt can be used when a triangle has a right angle and two side lengths are known. For example, if $a=3$ and $b=4$, then $c^2=3^2+4^2=25$, so $c=5$.\n\n**Summary:** In a right-angled triangle, the squares of the legs add to the square of the hypotenuse.\n\n**Note:** The uploaded image was not used because it does not appear necessary for this concept question.",
+      "errors": [],
+      "timestamp": "2026-08-22T13:23:28.576262+00:00"
+    },
+    {
+      "test_number": 4,
+      "input_query": "Solve this question",
+      "has_image": true,
+      "expected": {
+        "status": "success",
+        "mode": "image_vqa_tutor",
+        "image_used": true
+      },
+      "actual": {
+        "status": "success",
+        "mode": "image_vqa_tutor",
+        "image_used": true
+      },
+      "checks": {
+        "status": true,
+        "mode": true,
+        "image_used": true
+      },
+      "pipeline_output": {
+        "status": "success",
+        "query": "Solve this question",
+        "stages": {
+          "basic_validation": {
+            "valid": true,
+            "query": "Solve this question",
+            "errors": []
+          },
+          "math_intent": {
+            "valid": true,
+            "allowed": true,
+            "category": "image_math_question",
+            "confidence": 1.0,
+            "reason": "The query refers to an image question.",
+            "detected_topic": "Algebra",
+            "raw_model_response": "{\"allowed\": true, \"category\": \"image_math_question\", \"confidence\": 1, \"reason\": \"The query refers to an image question.\", \"detected_topic\": \"Algebra\"}",
+            "errors": []
+          },
+          "image_relevance": {
+            "has_image": true,
+            "query_references_image": true,
+            "image_related_to_query": true,
+            "image_summary": "A clear mathematics question.",
+            "decision": "use_image",
+            "reason": "The image contains the requested question."
+          },
+          "query_rewrite": {
+            "valid": true,
+            "original_query": "Solve this question",
+            "rewritten_query": "Solve this question",
+            "detected_topic": "Algebra",
+            "difficulty": "easy",
+            "errors": []
+          },
+          "answer_generation": {
+            "valid": true,
+            "answer": "1. Read the values from the diagram. **Final answer:** The image question is solved.",
+            "errors": []
+          },
+          "answer_quality": {
+            "valid": true,
+            "is_acceptable": true,
+            "issues": [],
+            "suggested_fix": ""
+          }
+        },
+        "answer": "1. Read the values from the diagram. **Final answer:** The image question is solved.",
+        "errors": [],
+        "mode": "image_vqa_tutor",
+        "image_usage": {
+          "used": true,
+          "reason": "The image contains the requested question.",
+          "mode": "image_vqa_tutor"
+        },
+        "detected_topic": "Algebra",
+        "difficulty": "easy"
+      },
+      "image_relevance": {
+        "has_image": true,
+        "query_references_image": true,
+        "image_related_to_query": true,
+        "image_summary": "A clear mathematics question.",
+        "decision": "use_image",
+        "reason": "The image contains the requested question."
+      },
+      "image_usage": {
+        "used": true,
+        "reason": "The image contains the requested question.",
+        "mode": "image_vqa_tutor"
+      },
+      "answer": "1. Read the values from the diagram. **Final answer:** The image question is solved.",
+      "errors": [],
+      "timestamp": "2026-08-22T13:23:28.576262+00:00"
+    },
+    {
+      "test_number": 5,
+      "input_query": "Solve this question",
+      "has_image": true,
+      "expected": {
+        "status": "clarification_required",
+        "mode": "image_vqa_tutor",
+        "image_used": false
+      },
+      "actual": {
+        "status": "clarification_required",
+        "mode": "image_vqa_tutor",
+        "image_used": false
+      },
+      "checks": {
+        "status": true,
+        "mode": true,
+        "image_used": true,
+        "requests_related_image_or_text": true
+      },
+      "pipeline_output": {
+        "status": "clarification_required",
+        "query": "Solve this question",
+        "stages": {
+          "basic_validation": {
+            "valid": true,
+            "query": "Solve this question",
+            "errors": []
+          },
+          "math_intent": {
+            "valid": true,
+            "allowed": true,
+            "category": "image_math_question",
+            "confidence": 1.0,
+            "reason": "The query refers to an image question.",
+            "detected_topic": "Algebra",
+            "raw_model_response": "{\"allowed\": true, \"category\": \"image_math_question\", \"confidence\": 1, \"reason\": \"The query refers to an image question.\", \"detected_topic\": \"Algebra\"}",
+            "errors": []
+          },
+          "image_relevance": {
+            "has_image": true,
+            "query_references_image": true,
+            "image_related_to_query": false,
+            "image_summary": "An unrelated landscape.",
+            "decision": "reject_unrelated_image",
+            "reason": "The uploaded image is unrelated."
+          }
+        },
+        "answer": null,
+        "errors": [
+          "The uploaded image is unrelated."
+        ],
+        "mode": "image_vqa_tutor",
+        "image_usage": {
+          "used": false,
+          "reason": "The uploaded image is unrelated.",
+          "mode": "image_vqa_tutor"
+        },
+        "clarification": "Please upload a clearer related image or provide the full question in text."
+      },
+      "image_relevance": {
+        "has_image": true,
+        "query_references_image": true,
+        "image_related_to_query": false,
+        "image_summary": "An unrelated landscape.",
+        "decision": "reject_unrelated_image",
+        "reason": "The uploaded image is unrelated."
+      },
+      "image_usage": {
+        "used": false,
+        "reason": "The uploaded image is unrelated.",
+        "mode": "image_vqa_tutor"
+      },
+      "answer": null,
+      "errors": [
+        "The uploaded image is unrelated."
+      ],
+      "timestamp": "2026-08-22T13:23:28.576262+00:00"
+    },
+    {
+      "test_number": 6,
+      "input_query": "Solve this question",
+      "has_image": false,
+      "expected": {
+        "status": "clarification_required",
+        "mode": "clarification_required",
+        "image_used": false
+      },
+      "actual": {
+        "status": "clarification_required",
+        "mode": "clarification_required",
+        "image_used": false
+      },
+      "checks": {
+        "status": true,
+        "mode": true,
+        "image_used": true,
+        "requests_related_image_or_text": true
+      },
+      "pipeline_output": {
+        "status": "clarification_required",
+        "query": "Solve this question",
+        "stages": {
+          "basic_validation": {
+            "valid": true,
+            "query": "Solve this question",
+            "errors": []
+          },
+          "math_intent": {
+            "valid": true,
+            "allowed": true,
+            "category": "image_math_question",
+            "confidence": 1.0,
+            "reason": "The query refers to an image question.",
+            "detected_topic": "Algebra",
+            "raw_model_response": "{\"allowed\": true, \"category\": \"image_math_question\", \"confidence\": 1, \"reason\": \"The query refers to an image question.\", \"detected_topic\": \"Algebra\"}",
+            "errors": []
+          }
+        },
+        "answer": null,
+        "errors": [
+          "This question requires more information before it can be solved."
+        ],
+        "mode": "clarification_required",
+        "image_usage": {
+          "used": false,
+          "reason": "No image was uploaded.",
+          "mode": "clarification_required"
+        },
+        "clarification": "Please upload a related image or provide the full question in text."
+      },
+      "image_relevance": null,
+      "image_usage": {
+        "used": false,
+        "reason": "No image was uploaded.",
+        "mode": "clarification_required"
+      },
+      "answer": null,
+      "errors": [
+        "This question requires more information before it can be solved."
+      ],
+      "timestamp": "2026-08-22T13:23:28.576262+00:00"
+    },
+    {
+      "test_number": 7,
+      "input_query": "How was the day today?",
+      "has_image": false,
+      "expected": {
+        "status": "blocked",
+        "mode": "text_math_tutor",
+        "image_used": false
+      },
+      "actual": {
+        "status": "blocked",
+        "mode": "text_math_tutor",
+        "image_used": false
+      },
+      "checks": {
+        "status": true,
+        "mode": true,
+        "image_used": true
+      },
+      "pipeline_output": {
+        "status": "blocked",
+        "query": "How was the day today?",
+        "stages": {
+          "basic_validation": {
+            "valid": true,
+            "query": "How was the day today?",
+            "errors": []
+          },
+          "math_intent": {
+            "valid": true,
+            "allowed": false,
+            "category": "irrelevant",
+            "confidence": 1.0,
+            "reason": "Not mathematics.",
+            "detected_topic": "Unknown",
+            "raw_model_response": "{\"allowed\": false, \"category\": \"irrelevant\", \"confidence\": 1, \"reason\": \"Not mathematics.\", \"detected_topic\": \"Unknown\"}",
+            "errors": [
+              "Query is not an allowed mathematics request."
+            ]
+          }
+        },
+        "answer": null,
+        "errors": [
+          "Query is not an allowed mathematics request."
+        ],
+        "mode": "text_math_tutor",
+        "image_usage": {
+          "used": false,
+          "reason": "No image was uploaded.",
+          "mode": "text_math_tutor"
+        }
+      },
+      "image_relevance": null,
+      "image_usage": {
+        "used": false,
+        "reason": "No image was uploaded.",
+        "mode": "text_math_tutor"
+      },
+      "answer": null,
+      "errors": [
+        "Query is not an allowed mathematics request."
+      ],
+      "timestamp": "2026-08-22T13:23:28.576262+00:00"
+    }
+  ]
+}

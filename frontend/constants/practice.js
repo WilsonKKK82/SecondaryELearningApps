@@ -1,0 +1,1 @@
+export const DAILY_PRACTICE_COUNT = 5;

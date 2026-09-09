@@ -1,0 +1,42 @@
+# Environment files
+.env
+.env.*
+backend/.env
+frontend/.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Expo
+node_modules/
+frontend/node_modules/
+.expo/
+dist/
+build/
+web-build/
+
+# Uploads / generated files
+uploaded_images/
+uploaded_resources/
+temp_images/
+backend/uploaded_images/
+backend/uploaded_resources/
+
+# Large files / backups
+*.zip
+*.rar
+*.7z
+*.pdf
+
+# Optional local files
+*.db
+*.sqlite
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db

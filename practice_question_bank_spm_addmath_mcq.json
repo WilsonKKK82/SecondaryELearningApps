@@ -1,0 +1,3470 @@
+{
+  "title": "SPM / KSSM Additional Mathematics MCQ Practice Question Bank",
+  "version": "1.0",
+  "description": "Multiple-choice-only practice question bank for the app. Designed to replace generic or unrelated practice questions.",
+  "question_count": 108,
+  "format_notes": [
+    "Grade using selected option id compared with correctOptionId.",
+    "Render question, options, and explanation using the same math renderer as AI responses.",
+    "Do not use open-ended free-text answer checking for this practice module.",
+    "Questions are intentionally mixed by skill so a topic does not only test one repeated method."
+  ],
+  "questions": [
+    {
+      "id": "form4-functions-001",
+      "topicId": "form4-functions",
+      "topic": "Functions",
+      "form": "Form 4",
+      "chapter": "Chapter 1",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "Which statement best describes a function?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Each input has exactly one output"
+        },
+        {
+          "id": "B",
+          "text": "Each input must have two outputs"
+        },
+        {
+          "id": "C",
+          "text": "The output is always larger than the input"
+        },
+        {
+          "id": "D",
+          "text": "The graph must be a straight line"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A function pairs every allowed input with exactly one output."
+    },
+    {
+      "id": "form4-functions-002",
+      "topicId": "form4-functions",
+      "topic": "Functions",
+      "form": "Form 4",
+      "chapter": "Chapter 1",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "substitution",
+      "question_type": "multiple_choice",
+      "question": "Given f(x) = 2x + 3, find f(4).",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Substitute x = 4: f(4) = 2(4) + 3 = 11."
+    },
+    {
+      "id": "form4-functions-003",
+      "topicId": "form4-functions",
+      "topic": "Functions",
+      "form": "Form 4",
+      "chapter": "Chapter 1",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "domain",
+      "question_type": "multiple_choice",
+      "question": "For f(x) = √(x - 2), what is the domain?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x ≥ 2"
+        },
+        {
+          "id": "B",
+          "text": "x > 2"
+        },
+        {
+          "id": "C",
+          "text": "x ≤ 2"
+        },
+        {
+          "id": "D",
+          "text": "All real numbers"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The expression inside the square root must be non-negative: x - 2 ≥ 0, so x ≥ 2."
+    },
+    {
+      "id": "form4-functions-004",
+      "topicId": "form4-functions",
+      "topic": "Functions",
+      "form": "Form 4",
+      "chapter": "Chapter 1",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "inverse",
+      "question_type": "multiple_choice",
+      "question": "Given f(x) = 3x - 1, find f⁻¹(x).",
+      "options": [
+        {
+          "id": "A",
+          "text": "(x - 1) / 3"
+        },
+        {
+          "id": "B",
+          "text": "(x + 1) / 3"
+        },
+        {
+          "id": "C",
+          "text": "3x + 1"
+        },
+        {
+          "id": "D",
+          "text": "1 / (3x - 1)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Let y = 3x - 1. Then x = (y + 1) / 3, so f⁻¹(x) = (x + 1) / 3."
+    },
+    {
+      "id": "form4-functions-005",
+      "topicId": "form4-functions",
+      "topic": "Functions",
+      "form": "Form 4",
+      "chapter": "Chapter 1",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "composite",
+      "question_type": "multiple_choice",
+      "question": "Given f(x) = x + 2 and g(x) = 3x, find f(g(2)).",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "First find g(2) = 6. Then f(6) = 6 + 2 = 8."
+    },
+    {
+      "id": "form4-functions-006",
+      "topicId": "form4-functions",
+      "topic": "Functions",
+      "form": "Form 4",
+      "chapter": "Chapter 1",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "range",
+      "question_type": "multiple_choice",
+      "question": "For f(x) = x² with domain {-2, -1, 0, 1, 2}, what is the range?",
+      "options": [
+        {
+          "id": "A",
+          "text": "{-2, -1, 0, 1, 2}"
+        },
+        {
+          "id": "B",
+          "text": "{0, 1, 4}"
+        },
+        {
+          "id": "C",
+          "text": "{1, 2, 4}"
+        },
+        {
+          "id": "D",
+          "text": "All real numbers"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The outputs are 4, 1, 0, 1, 4. Therefore, the range is {0, 1, 4}."
+    },
+    {
+      "id": "form4-quadratic-functions-001",
+      "topicId": "form4-quadratic-functions",
+      "topic": "Quadratic Functions",
+      "form": "Form 4",
+      "chapter": "Chapter 2",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "roots",
+      "question_type": "multiple_choice",
+      "question": "Solve x² - 5x + 6 = 0.",
+      "options": [
+        {
+          "id": "A",
+          "text": "x = 1, 6"
+        },
+        {
+          "id": "B",
+          "text": "x = 2, 3"
+        },
+        {
+          "id": "C",
+          "text": "x = -2, -3"
+        },
+        {
+          "id": "D",
+          "text": "x = 0, 5"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Factorise: x² - 5x + 6 = (x - 2)(x - 3). Therefore, x = 2 or x = 3."
+    },
+    {
+      "id": "form4-quadratic-functions-002",
+      "topicId": "form4-quadratic-functions",
+      "topic": "Quadratic Functions",
+      "form": "Form 4",
+      "chapter": "Chapter 2",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "discriminant",
+      "question_type": "multiple_choice",
+      "question": "For x² + 4x + 4 = 0, what is the discriminant?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "16"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Discriminant = b² - 4ac = 4² - 4(1)(4) = 0."
+    },
+    {
+      "id": "form4-quadratic-functions-003",
+      "topicId": "form4-quadratic-functions",
+      "topic": "Quadratic Functions",
+      "form": "Form 4",
+      "chapter": "Chapter 2",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "graph",
+      "question_type": "multiple_choice",
+      "question": "For y = (x - 3)² + 2, what is the axis of symmetry?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x = -3"
+        },
+        {
+          "id": "B",
+          "text": "x = 2"
+        },
+        {
+          "id": "C",
+          "text": "x = 3"
+        },
+        {
+          "id": "D",
+          "text": "y = 2"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "In y = (x - h)² + k, the axis of symmetry is x = h. Here h = 3."
+    },
+    {
+      "id": "form4-quadratic-functions-004",
+      "topicId": "form4-quadratic-functions",
+      "topic": "Quadratic Functions",
+      "form": "Form 4",
+      "chapter": "Chapter 2",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "turning point",
+      "question_type": "multiple_choice",
+      "question": "Find the minimum value of y = x² - 6x + 10.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "10"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Complete the square: y = (x - 3)² + 1. The minimum value is 1."
+    },
+    {
+      "id": "form4-quadratic-functions-005",
+      "topicId": "form4-quadratic-functions",
+      "topic": "Quadratic Functions",
+      "form": "Form 4",
+      "chapter": "Chapter 2",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "graph concept",
+      "question_type": "multiple_choice",
+      "question": "If the coefficient of x² is negative, the quadratic graph opens:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Upwards"
+        },
+        {
+          "id": "B",
+          "text": "Downwards"
+        },
+        {
+          "id": "C",
+          "text": "To the left"
+        },
+        {
+          "id": "D",
+          "text": "To the right"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "For y = ax² + bx + c, if a < 0, the parabola opens downwards."
+    },
+    {
+      "id": "form4-quadratic-functions-006",
+      "topicId": "form4-quadratic-functions",
+      "topic": "Quadratic Functions",
+      "form": "Form 4",
+      "chapter": "Chapter 2",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "roots property",
+      "question_type": "multiple_choice",
+      "question": "For 2x² - 5x + 3 = 0, what are the sum and product of the roots?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sum = 5/2, product = 3/2"
+        },
+        {
+          "id": "B",
+          "text": "Sum = -5/2, product = 3/2"
+        },
+        {
+          "id": "C",
+          "text": "Sum = 5, product = 3"
+        },
+        {
+          "id": "D",
+          "text": "Sum = 3/2, product = 5/2"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "For ax² + bx + c = 0, sum = -b/a = 5/2 and product = c/a = 3/2."
+    },
+    {
+      "id": "form4-systems-equations-001",
+      "topicId": "form4-systems-equations",
+      "topic": "Systems of Equations",
+      "form": "Form 4",
+      "chapter": "Chapter 3",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "solving",
+      "question_type": "multiple_choice",
+      "question": "Solve the system: 2x + y = 7 and x - y = 2.",
+      "options": [
+        {
+          "id": "A",
+          "text": "x = 1, y = 5"
+        },
+        {
+          "id": "B",
+          "text": "x = 2, y = 3"
+        },
+        {
+          "id": "C",
+          "text": "x = 3, y = 1"
+        },
+        {
+          "id": "D",
+          "text": "x = 4, y = -1"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Add the equations: 3x = 9, so x = 3. Then y = 1."
+    },
+    {
+      "id": "form4-systems-equations-002",
+      "topicId": "form4-systems-equations",
+      "topic": "Systems of Equations",
+      "form": "Form 4",
+      "chapter": "Chapter 3",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "The solution to two simultaneous linear equations represents:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The gradient of one line"
+        },
+        {
+          "id": "B",
+          "text": "The point where the two lines intersect"
+        },
+        {
+          "id": "C",
+          "text": "The area under a graph"
+        },
+        {
+          "id": "D",
+          "text": "The maximum value only"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A pair of simultaneous linear equations is solved by finding the intersection point of the two lines."
+    },
+    {
+      "id": "form4-systems-equations-003",
+      "topicId": "form4-systems-equations",
+      "topic": "Systems of Equations",
+      "form": "Form 4",
+      "chapter": "Chapter 3",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "substitution",
+      "question_type": "multiple_choice",
+      "question": "If x = 2 and 3x + 2y = 12, find y.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Substitute x = 2: 6 + 2y = 12, so y = 3."
+    },
+    {
+      "id": "form4-systems-equations-004",
+      "topicId": "form4-systems-equations",
+      "topic": "Systems of Equations",
+      "form": "Form 4",
+      "chapter": "Chapter 3",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "Two straight lines have no solution when they are:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Intersecting"
+        },
+        {
+          "id": "B",
+          "text": "Parallel and different"
+        },
+        {
+          "id": "C",
+          "text": "The same line"
+        },
+        {
+          "id": "D",
+          "text": "Perpendicular"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Parallel different lines do not meet, so there is no common solution."
+    },
+    {
+      "id": "form4-systems-equations-005",
+      "topicId": "form4-systems-equations",
+      "topic": "Systems of Equations",
+      "form": "Form 4",
+      "chapter": "Chapter 3",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "solving",
+      "question_type": "multiple_choice",
+      "question": "Solve y = x + 1 and y = 2x - 3.",
+      "options": [
+        {
+          "id": "A",
+          "text": "x = 2, y = 3"
+        },
+        {
+          "id": "B",
+          "text": "x = 3, y = 4"
+        },
+        {
+          "id": "C",
+          "text": "x = 4, y = 5"
+        },
+        {
+          "id": "D",
+          "text": "x = 5, y = 6"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Set x + 1 = 2x - 3. Then x = 4 and y = 5."
+    },
+    {
+      "id": "form4-systems-equations-006",
+      "topicId": "form4-systems-equations",
+      "topic": "Systems of Equations",
+      "form": "Form 4",
+      "chapter": "Chapter 3",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "nonlinear",
+      "question_type": "multiple_choice",
+      "question": "If x + y = 5 and xy = 6, which pair can be x and y?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 4"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3"
+        },
+        {
+          "id": "C",
+          "text": "-2 and -3"
+        },
+        {
+          "id": "D",
+          "text": "0 and 5"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The numbers 2 and 3 have sum 5 and product 6."
+    },
+    {
+      "id": "form4-indices-surds-logarithms-001",
+      "topicId": "form4-indices-surds-logarithms",
+      "topic": "Indices, Surds and Logarithms",
+      "form": "Form 4",
+      "chapter": "Chapter 4",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "law",
+      "question_type": "multiple_choice",
+      "question": "Which index law is correct for multiplying terms with the same base?",
+      "options": [
+        {
+          "id": "A",
+          "text": "aᵐ × aⁿ = aᵐ⁺ⁿ"
+        },
+        {
+          "id": "B",
+          "text": "aᵐ × aⁿ = aᵐ⁻ⁿ"
+        },
+        {
+          "id": "C",
+          "text": "aᵐ × aⁿ = aᵐⁿ"
+        },
+        {
+          "id": "D",
+          "text": "aᵐ × aⁿ = a / mn"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "When multiplying powers with the same base, add the indices: aᵐ × aⁿ = aᵐ⁺ⁿ."
+    },
+    {
+      "id": "form4-indices-surds-logarithms-002",
+      "topicId": "form4-indices-surds-logarithms",
+      "topic": "Indices, Surds and Logarithms",
+      "form": "Form 4",
+      "chapter": "Chapter 4",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "calculation",
+      "question_type": "multiple_choice",
+      "question": "Evaluate 2³ × 2².",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "16"
+        },
+        {
+          "id": "C",
+          "text": "32"
+        },
+        {
+          "id": "D",
+          "text": "64"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Using index law, 2³ × 2² = 2⁵ = 32."
+    },
+    {
+      "id": "form4-indices-surds-logarithms-003",
+      "topicId": "form4-indices-surds-logarithms",
+      "topic": "Indices, Surds and Logarithms",
+      "form": "Form 4",
+      "chapter": "Chapter 4",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "surds",
+      "question_type": "multiple_choice",
+      "question": "Simplify √50.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5√2"
+        },
+        {
+          "id": "B",
+          "text": "2√5"
+        },
+        {
+          "id": "C",
+          "text": "10√5"
+        },
+        {
+          "id": "D",
+          "text": "25√2"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "√50 = √(25 × 2) = 5√2."
+    },
+    {
+      "id": "form4-indices-surds-logarithms-004",
+      "topicId": "form4-indices-surds-logarithms",
+      "topic": "Indices, Surds and Logarithms",
+      "form": "Form 4",
+      "chapter": "Chapter 4",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "logarithm",
+      "question_type": "multiple_choice",
+      "question": "Evaluate log₂ 32.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Since 2⁵ = 32, log₂ 32 = 5."
+    },
+    {
+      "id": "form4-indices-surds-logarithms-005",
+      "topicId": "form4-indices-surds-logarithms",
+      "topic": "Indices, Surds and Logarithms",
+      "form": "Form 4",
+      "chapter": "Chapter 4",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "If logₐ b = c, which statement is equivalent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "aᵇ = c"
+        },
+        {
+          "id": "B",
+          "text": "aᶜ = b"
+        },
+        {
+          "id": "C",
+          "text": "bᶜ = a"
+        },
+        {
+          "id": "D",
+          "text": "cᵃ = b"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "By definition, logₐ b = c means aᶜ = b."
+    },
+    {
+      "id": "form4-indices-surds-logarithms-006",
+      "topicId": "form4-indices-surds-logarithms",
+      "topic": "Indices, Surds and Logarithms",
+      "form": "Form 4",
+      "chapter": "Chapter 4",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "equation",
+      "question_type": "multiple_choice",
+      "question": "Solve 3ˣ = 81.",
+      "options": [
+        {
+          "id": "A",
+          "text": "x = 2"
+        },
+        {
+          "id": "B",
+          "text": "x = 3"
+        },
+        {
+          "id": "C",
+          "text": "x = 4"
+        },
+        {
+          "id": "D",
+          "text": "x = 9"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Since 81 = 3⁴, the value of x is 4."
+    },
+    {
+      "id": "form4-progressions-001",
+      "topicId": "form4-progressions",
+      "topic": "Progressions",
+      "form": "Form 4",
+      "chapter": "Chapter 5",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "Which formula gives the nth term of an arithmetic progression?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tₙ = a + (n - 1)d"
+        },
+        {
+          "id": "B",
+          "text": "Tₙ = arⁿ⁻¹"
+        },
+        {
+          "id": "C",
+          "text": "Sₙ = n²"
+        },
+        {
+          "id": "D",
+          "text": "Tₙ = a / r"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "For an arithmetic progression, Tₙ = a + (n - 1)d."
+    },
+    {
+      "id": "form4-progressions-002",
+      "topicId": "form4-progressions",
+      "topic": "Progressions",
+      "form": "Form 4",
+      "chapter": "Chapter 5",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "calculation",
+      "question_type": "multiple_choice",
+      "question": "Find the 5th term of the arithmetic progression 3, 7, 11, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "17"
+        },
+        {
+          "id": "C",
+          "text": "19"
+        },
+        {
+          "id": "D",
+          "text": "21"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The common difference is 4. T₅ = 3 + 4(4) = 19."
+    },
+    {
+      "id": "form4-progressions-003",
+      "topicId": "form4-progressions",
+      "topic": "Progressions",
+      "form": "Form 4",
+      "chapter": "Chapter 5",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "Which formula gives the nth term of a geometric progression?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tₙ = a + (n - 1)d"
+        },
+        {
+          "id": "B",
+          "text": "Tₙ = arⁿ⁻¹"
+        },
+        {
+          "id": "C",
+          "text": "Tₙ = n(a + d)"
+        },
+        {
+          "id": "D",
+          "text": "Tₙ = a - nr"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "For a geometric progression, Tₙ = arⁿ⁻¹."
+    },
+    {
+      "id": "form4-progressions-004",
+      "topicId": "form4-progressions",
+      "topic": "Progressions",
+      "form": "Form 4",
+      "chapter": "Chapter 5",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "calculation",
+      "question_type": "multiple_choice",
+      "question": "Find the 4th term of the geometric progression 2, 6, 18, ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "36"
+        },
+        {
+          "id": "C",
+          "text": "54"
+        },
+        {
+          "id": "D",
+          "text": "72"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The common ratio is 3. T₄ = 2 × 3³ = 54."
+    },
+    {
+      "id": "form4-progressions-005",
+      "topicId": "form4-progressions",
+      "topic": "Progressions",
+      "form": "Form 4",
+      "chapter": "Chapter 5",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "sum",
+      "question_type": "multiple_choice",
+      "question": "Find the sum of the first 5 terms of 2, 4, 6, 8, 10.",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "35"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Add the terms: 2 + 4 + 6 + 8 + 10 = 30."
+    },
+    {
+      "id": "form4-progressions-006",
+      "topicId": "form4-progressions",
+      "topic": "Progressions",
+      "form": "Form 4",
+      "chapter": "Chapter 5",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "interpretation",
+      "question_type": "multiple_choice",
+      "question": "What is the common difference of 10, 7, 4, 1, ...?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "-3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "-4"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Each term decreases by 3, so the common difference is -3."
+    },
+    {
+      "id": "form4-linear-law-001",
+      "topicId": "form4-linear-law",
+      "topic": "Linear Law",
+      "form": "Form 4",
+      "chapter": "Chapter 6",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "linearising",
+      "question_type": "multiple_choice",
+      "question": "If y = abˣ, which transformation gives a straight-line relation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "log y = log a + x log b"
+        },
+        {
+          "id": "B",
+          "text": "y = a + bx"
+        },
+        {
+          "id": "C",
+          "text": "x = log a + y log b"
+        },
+        {
+          "id": "D",
+          "text": "log x = log a + y log b"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Taking logarithms gives log y = log a + x log b, which is linear in x."
+    },
+    {
+      "id": "form4-linear-law-002",
+      "topicId": "form4-linear-law",
+      "topic": "Linear Law",
+      "form": "Form 4",
+      "chapter": "Chapter 6",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "gradient",
+      "question_type": "multiple_choice",
+      "question": "Find the gradient of the straight line through (1, 2) and (3, 10).",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Gradient = (10 - 2) / (3 - 1) = 4."
+    },
+    {
+      "id": "form4-linear-law-003",
+      "topicId": "form4-linear-law",
+      "topic": "Linear Law",
+      "form": "Form 4",
+      "chapter": "Chapter 6",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "In y = mx + c, what does m represent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "y-intercept"
+        },
+        {
+          "id": "B",
+          "text": "gradient"
+        },
+        {
+          "id": "C",
+          "text": "x-intercept"
+        },
+        {
+          "id": "D",
+          "text": "area"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "In y = mx + c, m is the gradient."
+    },
+    {
+      "id": "form4-linear-law-004",
+      "topicId": "form4-linear-law",
+      "topic": "Linear Law",
+      "form": "Form 4",
+      "chapter": "Chapter 6",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "In linear law, why are variables transformed?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To make the relation look linear"
+        },
+        {
+          "id": "B",
+          "text": "To remove all data"
+        },
+        {
+          "id": "C",
+          "text": "To avoid plotting a graph"
+        },
+        {
+          "id": "D",
+          "text": "To change the answer randomly"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Transforming variables helps convert a non-linear relation into a straight-line graph."
+    },
+    {
+      "id": "form4-linear-law-005",
+      "topicId": "form4-linear-law",
+      "topic": "Linear Law",
+      "form": "Form 4",
+      "chapter": "Chapter 6",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "linearising",
+      "question_type": "multiple_choice",
+      "question": "If y = kxⁿ, what is the gradient of the graph of log y against log x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "k"
+        },
+        {
+          "id": "B",
+          "text": "log k"
+        },
+        {
+          "id": "C",
+          "text": "n"
+        },
+        {
+          "id": "D",
+          "text": "x"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "log y = log k + n log x. The gradient is n."
+    },
+    {
+      "id": "form4-linear-law-006",
+      "topicId": "form4-linear-law",
+      "topic": "Linear Law",
+      "form": "Form 4",
+      "chapter": "Chapter 6",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "calculation",
+      "question_type": "multiple_choice",
+      "question": "If Y = 2X + 3, find Y when X = 4.",
+      "options": [
+        {
+          "id": "A",
+          "text": "7"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Y = 2(4) + 3 = 11."
+    },
+    {
+      "id": "form4-coordinate-geometry-001",
+      "topicId": "form4-coordinate-geometry",
+      "topic": "Coordinate Geometry",
+      "form": "Form 4",
+      "chapter": "Chapter 7",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "midpoint",
+      "question_type": "multiple_choice",
+      "question": "Find the midpoint of (2, 3) and (6, 7).",
+      "options": [
+        {
+          "id": "A",
+          "text": "(3, 4)"
+        },
+        {
+          "id": "B",
+          "text": "(4, 5)"
+        },
+        {
+          "id": "C",
+          "text": "(5, 6)"
+        },
+        {
+          "id": "D",
+          "text": "(8, 10)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Midpoint = ((2 + 6) / 2, (3 + 7) / 2) = (4, 5)."
+    },
+    {
+      "id": "form4-coordinate-geometry-002",
+      "topicId": "form4-coordinate-geometry",
+      "topic": "Coordinate Geometry",
+      "form": "Form 4",
+      "chapter": "Chapter 7",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "distance",
+      "question_type": "multiple_choice",
+      "question": "Find the distance between (0, 0) and (3, 4).",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Distance = √(3² + 4²) = 5."
+    },
+    {
+      "id": "form4-coordinate-geometry-003",
+      "topicId": "form4-coordinate-geometry",
+      "topic": "Coordinate Geometry",
+      "form": "Form 4",
+      "chapter": "Chapter 7",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "gradient",
+      "question_type": "multiple_choice",
+      "question": "Find the gradient of the line through (1, 2) and (3, 6).",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Gradient = (6 - 2) / (3 - 1) = 2."
+    },
+    {
+      "id": "form4-coordinate-geometry-004",
+      "topicId": "form4-coordinate-geometry",
+      "topic": "Coordinate Geometry",
+      "form": "Form 4",
+      "chapter": "Chapter 7",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "perpendicular",
+      "question_type": "multiple_choice",
+      "question": "A line has gradient 2. What is the gradient of a perpendicular line?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "-2"
+        },
+        {
+          "id": "C",
+          "text": "1/2"
+        },
+        {
+          "id": "D",
+          "text": "-1/2"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Perpendicular gradients multiply to -1, so the gradient is -1/2."
+    },
+    {
+      "id": "form4-coordinate-geometry-005",
+      "topicId": "form4-coordinate-geometry",
+      "topic": "Coordinate Geometry",
+      "form": "Form 4",
+      "chapter": "Chapter 7",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "line equation",
+      "question_type": "multiple_choice",
+      "question": "Which equation represents the line with gradient 3 passing through (1, 2)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "y - 2 = 3(x - 1)"
+        },
+        {
+          "id": "B",
+          "text": "y - 1 = 3(x - 2)"
+        },
+        {
+          "id": "C",
+          "text": "y = x + 3"
+        },
+        {
+          "id": "D",
+          "text": "x - 2 = 3(y - 1)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Using y - y₁ = m(x - x₁), the equation is y - 2 = 3(x - 1)."
+    },
+    {
+      "id": "form4-coordinate-geometry-006",
+      "topicId": "form4-coordinate-geometry",
+      "topic": "Coordinate Geometry",
+      "form": "Form 4",
+      "chapter": "Chapter 7",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "area",
+      "question_type": "multiple_choice",
+      "question": "Find the area of the triangle with vertices (0, 0), (4, 0), and (0, 3).",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "7"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Base = 4 and height = 3. Area = 1/2 × 4 × 3 = 6."
+    },
+    {
+      "id": "form4-vectors-001",
+      "topicId": "form4-vectors",
+      "topic": "Vectors",
+      "form": "Form 4",
+      "chapter": "Chapter 8",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "addition",
+      "question_type": "multiple_choice",
+      "question": "If a = (2, 3) and b = (1, -1), find a + b.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1, 4)"
+        },
+        {
+          "id": "B",
+          "text": "(3, 2)"
+        },
+        {
+          "id": "C",
+          "text": "(2, -3)"
+        },
+        {
+          "id": "D",
+          "text": "(4, 3)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Add corresponding components: (2 + 1, 3 + (-1)) = (3, 2)."
+    },
+    {
+      "id": "form4-vectors-002",
+      "topicId": "form4-vectors",
+      "topic": "Vectors",
+      "form": "Form 4",
+      "chapter": "Chapter 8",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "scalar multiplication",
+      "question_type": "multiple_choice",
+      "question": "If a = (2, 3), find 2a.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(2, 6)"
+        },
+        {
+          "id": "B",
+          "text": "(4, 3)"
+        },
+        {
+          "id": "C",
+          "text": "(4, 6)"
+        },
+        {
+          "id": "D",
+          "text": "(1, 1.5)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Multiply each component by 2: 2a = (4, 6)."
+    },
+    {
+      "id": "form4-vectors-003",
+      "topicId": "form4-vectors",
+      "topic": "Vectors",
+      "form": "Form 4",
+      "chapter": "Chapter 8",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "magnitude",
+      "question_type": "multiple_choice",
+      "question": "Find the magnitude of vector (3, 4).",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "7"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Magnitude = √(3² + 4²) = 5."
+    },
+    {
+      "id": "form4-vectors-004",
+      "topicId": "form4-vectors",
+      "topic": "Vectors",
+      "form": "Form 4",
+      "chapter": "Chapter 8",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "parallel",
+      "question_type": "multiple_choice",
+      "question": "Which pair of vectors is parallel?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(2, 4) and (1, 2)"
+        },
+        {
+          "id": "B",
+          "text": "(2, 3) and (3, 2)"
+        },
+        {
+          "id": "C",
+          "text": "(1, 0) and (0, 1)"
+        },
+        {
+          "id": "D",
+          "text": "(3, 4) and (4, 3)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "(2, 4) = 2(1, 2), so the vectors are parallel."
+    },
+    {
+      "id": "form4-vectors-005",
+      "topicId": "form4-vectors",
+      "topic": "Vectors",
+      "form": "Form 4",
+      "chapter": "Chapter 8",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "position vector",
+      "question_type": "multiple_choice",
+      "question": "If A has position vector a and B has position vector b, what is vector AB?",
+      "options": [
+        {
+          "id": "A",
+          "text": "a + b"
+        },
+        {
+          "id": "B",
+          "text": "a - b"
+        },
+        {
+          "id": "C",
+          "text": "b - a"
+        },
+        {
+          "id": "D",
+          "text": "ab"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Vector AB is final position minus initial position, so AB = b - a."
+    },
+    {
+      "id": "form4-vectors-006",
+      "topicId": "form4-vectors",
+      "topic": "Vectors",
+      "form": "Form 4",
+      "chapter": "Chapter 8",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "dot product",
+      "question_type": "multiple_choice",
+      "question": "Find (2, 3) · (4, 1).",
+      "options": [
+        {
+          "id": "A",
+          "text": "8"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "11"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Dot product = 2(4) + 3(1) = 11."
+    },
+    {
+      "id": "form4-solution-triangles-001",
+      "topicId": "form4-solution-triangles",
+      "topic": "Solution of Triangles",
+      "form": "Form 4",
+      "chapter": "Chapter 9",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "area",
+      "question_type": "multiple_choice",
+      "question": "Area of a triangle with sides 6 and 8 and included angle 90° is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "24"
+        },
+        {
+          "id": "C",
+          "text": "48"
+        },
+        {
+          "id": "D",
+          "text": "96"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Area = 1/2 ab sin C = 1/2(6)(8)sin 90° = 24."
+    },
+    {
+      "id": "form4-solution-triangles-002",
+      "topicId": "form4-solution-triangles",
+      "topic": "Solution of Triangles",
+      "form": "Form 4",
+      "chapter": "Chapter 9",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "sine rule",
+      "question_type": "multiple_choice",
+      "question": "Which formula is the sine rule?",
+      "options": [
+        {
+          "id": "A",
+          "text": "a / sin A = b / sin B"
+        },
+        {
+          "id": "B",
+          "text": "a² = b² + c² - 2bc cos A"
+        },
+        {
+          "id": "C",
+          "text": "Area = 1/2 ab sin C"
+        },
+        {
+          "id": "D",
+          "text": "sin² A + cos² A = 1"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The sine rule relates sides and opposite angles: a / sin A = b / sin B."
+    },
+    {
+      "id": "form4-solution-triangles-003",
+      "topicId": "form4-solution-triangles",
+      "topic": "Solution of Triangles",
+      "form": "Form 4",
+      "chapter": "Chapter 9",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "cosine rule",
+      "question_type": "multiple_choice",
+      "question": "Which formula is the cosine rule for side c?",
+      "options": [
+        {
+          "id": "A",
+          "text": "c² = a² + b² - 2ab cos C"
+        },
+        {
+          "id": "B",
+          "text": "c = a + b"
+        },
+        {
+          "id": "C",
+          "text": "c² = a² - b²"
+        },
+        {
+          "id": "D",
+          "text": "c = ab sin C"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The cosine rule is c² = a² + b² - 2ab cos C."
+    },
+    {
+      "id": "form4-solution-triangles-004",
+      "topicId": "form4-solution-triangles",
+      "topic": "Solution of Triangles",
+      "form": "Form 4",
+      "chapter": "Chapter 9",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "calculation",
+      "question_type": "multiple_choice",
+      "question": "Using cosine rule, if a = 5, b = 5, and C = 60°, then c =",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "5√2"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "25"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "c² = 5² + 5² - 2(5)(5)cos 60° = 25, so c = 5."
+    },
+    {
+      "id": "form4-solution-triangles-005",
+      "topicId": "form4-solution-triangles",
+      "topic": "Solution of Triangles",
+      "form": "Form 4",
+      "chapter": "Chapter 9",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "trig ratio",
+      "question_type": "multiple_choice",
+      "question": "If opposite = 9 and hypotenuse = 15, then sin θ =",
+      "options": [
+        {
+          "id": "A",
+          "text": "3/5"
+        },
+        {
+          "id": "B",
+          "text": "4/5"
+        },
+        {
+          "id": "C",
+          "text": "5/3"
+        },
+        {
+          "id": "D",
+          "text": "5/4"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "sin θ = opposite / hypotenuse = 9 / 15 = 3/5."
+    },
+    {
+      "id": "form4-solution-triangles-006",
+      "topicId": "form4-solution-triangles",
+      "topic": "Solution of Triangles",
+      "form": "Form 4",
+      "chapter": "Chapter 9",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "strategy",
+      "question_type": "multiple_choice",
+      "question": "If all three sides of a triangle are known, which rule is usually best to find an angle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sine rule"
+        },
+        {
+          "id": "B",
+          "text": "Cosine rule"
+        },
+        {
+          "id": "C",
+          "text": "Index law"
+        },
+        {
+          "id": "D",
+          "text": "Linear law"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The cosine rule is suitable when three sides are known and an angle is required."
+    },
+    {
+      "id": "form4-index-numbers-001",
+      "topicId": "form4-index-numbers",
+      "topic": "Index Numbers",
+      "form": "Form 4",
+      "chapter": "Chapter 10",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "formula",
+      "question_type": "multiple_choice",
+      "question": "Which formula gives a price index?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Current price / Base price × 100"
+        },
+        {
+          "id": "B",
+          "text": "Base price / Current price × 100"
+        },
+        {
+          "id": "C",
+          "text": "Current price + Base price"
+        },
+        {
+          "id": "D",
+          "text": "Current price - Base price"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Price index = current price / base price × 100."
+    },
+    {
+      "id": "form4-index-numbers-002",
+      "topicId": "form4-index-numbers",
+      "topic": "Index Numbers",
+      "form": "Form 4",
+      "chapter": "Chapter 10",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "calculation",
+      "question_type": "multiple_choice",
+      "question": "If the base price is RM50 and the current price is RM60, what is the price index?",
+      "options": [
+        {
+          "id": "A",
+          "text": "83.3"
+        },
+        {
+          "id": "B",
+          "text": "100"
+        },
+        {
+          "id": "C",
+          "text": "110"
+        },
+        {
+          "id": "D",
+          "text": "120"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Index = 60 / 50 × 100 = 120."
+    },
+    {
+      "id": "form4-index-numbers-003",
+      "topicId": "form4-index-numbers",
+      "topic": "Index Numbers",
+      "form": "Form 4",
+      "chapter": "Chapter 10",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "weighted index",
+      "question_type": "multiple_choice",
+      "question": "Which expression represents a weighted index?",
+      "options": [
+        {
+          "id": "A",
+          "text": "ΣwI / Σw"
+        },
+        {
+          "id": "B",
+          "text": "ΣI / n"
+        },
+        {
+          "id": "C",
+          "text": "w + I"
+        },
+        {
+          "id": "D",
+          "text": "I / w"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A weighted index is calculated using ΣwI / Σw."
+    },
+    {
+      "id": "form4-index-numbers-004",
+      "topicId": "form4-index-numbers",
+      "topic": "Index Numbers",
+      "form": "Form 4",
+      "chapter": "Chapter 10",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "interpretation",
+      "question_type": "multiple_choice",
+      "question": "An index of 110 means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "10% decrease from base"
+        },
+        {
+          "id": "B",
+          "text": "10% increase from base"
+        },
+        {
+          "id": "C",
+          "text": "110% decrease"
+        },
+        {
+          "id": "D",
+          "text": "No change"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The base is 100. An index of 110 means 10% higher than the base value."
+    },
+    {
+      "id": "form4-index-numbers-005",
+      "topicId": "form4-index-numbers",
+      "topic": "Index Numbers",
+      "form": "Form 4",
+      "chapter": "Chapter 10",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "What is usually the index number for the base year?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "50"
+        },
+        {
+          "id": "C",
+          "text": "100"
+        },
+        {
+          "id": "D",
+          "text": "200"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The base year is normally assigned an index of 100."
+    },
+    {
+      "id": "form4-index-numbers-006",
+      "topicId": "form4-index-numbers",
+      "topic": "Index Numbers",
+      "form": "Form 4",
+      "chapter": "Chapter 10",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "calculation",
+      "question_type": "multiple_choice",
+      "question": "If the index is 125 and the base value is 80, find the current value.",
+      "options": [
+        {
+          "id": "A",
+          "text": "64"
+        },
+        {
+          "id": "B",
+          "text": "100"
+        },
+        {
+          "id": "C",
+          "text": "125"
+        },
+        {
+          "id": "D",
+          "text": "160"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Current value = 125 / 100 × 80 = 100."
+    },
+    {
+      "id": "form5-circular-measure-001",
+      "topicId": "form5-circular-measure",
+      "topic": "Circular Measure",
+      "form": "Form 5",
+      "chapter": "Chapter 1",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "conversion",
+      "question_type": "multiple_choice",
+      "question": "Convert π / 3 radians to degrees.",
+      "options": [
+        {
+          "id": "A",
+          "text": "30°"
+        },
+        {
+          "id": "B",
+          "text": "45°"
+        },
+        {
+          "id": "C",
+          "text": "60°"
+        },
+        {
+          "id": "D",
+          "text": "90°"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Since π radians = 180°, π / 3 radians = 60°."
+    },
+    {
+      "id": "form5-circular-measure-002",
+      "topicId": "form5-circular-measure",
+      "topic": "Circular Measure",
+      "form": "Form 5",
+      "chapter": "Chapter 1",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "arc length",
+      "question_type": "multiple_choice",
+      "question": "Find the arc length when r = 5 cm and θ = 2 radians.",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 cm"
+        },
+        {
+          "id": "B",
+          "text": "7 cm"
+        },
+        {
+          "id": "C",
+          "text": "10 cm"
+        },
+        {
+          "id": "D",
+          "text": "20 cm"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Arc length s = rθ = 5(2) = 10 cm."
+    },
+    {
+      "id": "form5-circular-measure-003",
+      "topicId": "form5-circular-measure",
+      "topic": "Circular Measure",
+      "form": "Form 5",
+      "chapter": "Chapter 1",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "sector area",
+      "question_type": "multiple_choice",
+      "question": "Find the sector area when r = 4 cm and θ = π / 2 radians.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2π cm²"
+        },
+        {
+          "id": "B",
+          "text": "4π cm²"
+        },
+        {
+          "id": "C",
+          "text": "8π cm²"
+        },
+        {
+          "id": "D",
+          "text": "16π cm²"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Area = 1/2 r²θ = 1/2(16)(π / 2) = 4π cm²."
+    },
+    {
+      "id": "form5-circular-measure-004",
+      "topicId": "form5-circular-measure",
+      "topic": "Circular Measure",
+      "form": "Form 5",
+      "chapter": "Chapter 1",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "A full circle is equal to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "π / 2 radians"
+        },
+        {
+          "id": "B",
+          "text": "π radians"
+        },
+        {
+          "id": "C",
+          "text": "2π radians"
+        },
+        {
+          "id": "D",
+          "text": "4π radians"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A full circle is 360°, which equals 2π radians."
+    },
+    {
+      "id": "form5-circular-measure-005",
+      "topicId": "form5-circular-measure",
+      "topic": "Circular Measure",
+      "form": "Form 5",
+      "chapter": "Chapter 1",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "conversion",
+      "question_type": "multiple_choice",
+      "question": "Convert 90° to radians.",
+      "options": [
+        {
+          "id": "A",
+          "text": "π / 6"
+        },
+        {
+          "id": "B",
+          "text": "π / 4"
+        },
+        {
+          "id": "C",
+          "text": "π / 2"
+        },
+        {
+          "id": "D",
+          "text": "π"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "90° = 90 / 180 × π = π / 2 radians."
+    },
+    {
+      "id": "form5-circular-measure-006",
+      "topicId": "form5-circular-measure",
+      "topic": "Circular Measure",
+      "form": "Form 5",
+      "chapter": "Chapter 1",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "perimeter",
+      "question_type": "multiple_choice",
+      "question": "Which formula gives the perimeter of a sector?",
+      "options": [
+        {
+          "id": "A",
+          "text": "rθ"
+        },
+        {
+          "id": "B",
+          "text": "1/2 r²θ"
+        },
+        {
+          "id": "C",
+          "text": "2r + rθ"
+        },
+        {
+          "id": "D",
+          "text": "πr²"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A sector perimeter includes two radii and the arc length, so P = 2r + rθ."
+    },
+    {
+      "id": "form5-differentiation-001",
+      "topicId": "form5-differentiation",
+      "topic": "Differentiation",
+      "form": "Form 5",
+      "chapter": "Chapter 2",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "rule",
+      "question_type": "multiple_choice",
+      "question": "Differentiate xⁿ with respect to x.",
+      "options": [
+        {
+          "id": "A",
+          "text": "nxⁿ⁻¹"
+        },
+        {
+          "id": "B",
+          "text": "xⁿ⁺¹ / (n + 1)"
+        },
+        {
+          "id": "C",
+          "text": "n / x"
+        },
+        {
+          "id": "D",
+          "text": "xⁿ"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Using the power rule, d/dx(xⁿ) = nxⁿ⁻¹."
+    },
+    {
+      "id": "form5-differentiation-002",
+      "topicId": "form5-differentiation",
+      "topic": "Differentiation",
+      "form": "Form 5",
+      "chapter": "Chapter 2",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "calculation",
+      "question_type": "multiple_choice",
+      "question": "If y = 3x² + 2x, find dy/dx.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3x + 2"
+        },
+        {
+          "id": "B",
+          "text": "6x + 2"
+        },
+        {
+          "id": "C",
+          "text": "6x² + 2"
+        },
+        {
+          "id": "D",
+          "text": "x³ + x²"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Differentiate term by term: dy/dx = 6x + 2."
+    },
+    {
+      "id": "form5-differentiation-003",
+      "topicId": "form5-differentiation",
+      "topic": "Differentiation",
+      "form": "Form 5",
+      "chapter": "Chapter 2",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "At a stationary point, dy/dx is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "-1"
+        },
+        {
+          "id": "B",
+          "text": "0"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "Undefined only"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A stationary point occurs when dy/dx = 0."
+    },
+    {
+      "id": "form5-differentiation-004",
+      "topicId": "form5-differentiation",
+      "topic": "Differentiation",
+      "form": "Form 5",
+      "chapter": "Chapter 2",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "tangent",
+      "question_type": "multiple_choice",
+      "question": "Find the gradient of y = x² at x = 3.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "dy/dx = 2x. At x = 3, gradient = 6."
+    },
+    {
+      "id": "form5-differentiation-005",
+      "topicId": "form5-differentiation",
+      "topic": "Differentiation",
+      "form": "Form 5",
+      "chapter": "Chapter 2",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "calculation",
+      "question_type": "multiple_choice",
+      "question": "Differentiate y = 5 with respect to x.",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "x"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The derivative of a constant is 0."
+    },
+    {
+      "id": "form5-differentiation-006",
+      "topicId": "form5-differentiation",
+      "topic": "Differentiation",
+      "form": "Form 5",
+      "chapter": "Chapter 2",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "interpretation",
+      "question_type": "multiple_choice",
+      "question": "If s is displacement and t is time, ds/dt represents:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Acceleration"
+        },
+        {
+          "id": "B",
+          "text": "Velocity"
+        },
+        {
+          "id": "C",
+          "text": "Distance only"
+        },
+        {
+          "id": "D",
+          "text": "Time"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The rate of change of displacement with respect to time is velocity."
+    },
+    {
+      "id": "form5-integration-001",
+      "topicId": "form5-integration",
+      "topic": "Integration",
+      "form": "Form 5",
+      "chapter": "Chapter 3",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "rule",
+      "question_type": "multiple_choice",
+      "question": "Which is the correct basic integration rule for xⁿ, where n ≠ -1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "∫xⁿ dx = xⁿ⁺¹ / (n + 1) + C"
+        },
+        {
+          "id": "B",
+          "text": "∫xⁿ dx = nxⁿ⁻¹"
+        },
+        {
+          "id": "C",
+          "text": "∫xⁿ dx = 1 / x"
+        },
+        {
+          "id": "D",
+          "text": "∫xⁿ dx = xⁿ"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Increase the power by 1 and divide by the new power."
+    },
+    {
+      "id": "form5-integration-002",
+      "topicId": "form5-integration",
+      "topic": "Integration",
+      "form": "Form 5",
+      "chapter": "Chapter 3",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "calculation",
+      "question_type": "multiple_choice",
+      "question": "Find ∫2x dx.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "x² + C"
+        },
+        {
+          "id": "C",
+          "text": "2x² + C"
+        },
+        {
+          "id": "D",
+          "text": "x + C"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "∫2x dx = x² + C."
+    },
+    {
+      "id": "form5-integration-003",
+      "topicId": "form5-integration",
+      "topic": "Integration",
+      "form": "Form 5",
+      "chapter": "Chapter 3",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "definite integral",
+      "question_type": "multiple_choice",
+      "question": "Evaluate ∫₀² x dx.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "∫x dx = x² / 2. From 0 to 2 gives 2² / 2 - 0 = 2."
+    },
+    {
+      "id": "form5-integration-004",
+      "topicId": "form5-integration",
+      "topic": "Integration",
+      "form": "Form 5",
+      "chapter": "Chapter 3",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "Integration can be described as the reverse process of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Differentiation"
+        },
+        {
+          "id": "B",
+          "text": "Factorisation"
+        },
+        {
+          "id": "C",
+          "text": "Expansion"
+        },
+        {
+          "id": "D",
+          "text": "Substitution only"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Integration reverses differentiation."
+    },
+    {
+      "id": "form5-integration-005",
+      "topicId": "form5-integration",
+      "topic": "Integration",
+      "form": "Form 5",
+      "chapter": "Chapter 3",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "interpretation",
+      "question_type": "multiple_choice",
+      "question": "For y ≥ 0, the definite integral under a curve represents:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gradient"
+        },
+        {
+          "id": "B",
+          "text": "Area"
+        },
+        {
+          "id": "C",
+          "text": "Intercept"
+        },
+        {
+          "id": "D",
+          "text": "Domain"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A definite integral can represent the area under a curve above the x-axis."
+    },
+    {
+      "id": "form5-integration-006",
+      "topicId": "form5-integration",
+      "topic": "Integration",
+      "form": "Form 5",
+      "chapter": "Chapter 3",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "constant",
+      "question_type": "multiple_choice",
+      "question": "Given y = x² + C and y = 5 when x = 2, find C.",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Substitute x = 2: 5 = 4 + C, so C = 1."
+    },
+    {
+      "id": "form5-permutation-combination-001",
+      "topicId": "form5-permutation-combination",
+      "topic": "Permutation and Combination",
+      "form": "Form 5",
+      "chapter": "Chapter 4",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "formula",
+      "question_type": "multiple_choice",
+      "question": "Which formula represents nPr?",
+      "options": [
+        {
+          "id": "A",
+          "text": "n! / (n - r)!"
+        },
+        {
+          "id": "B",
+          "text": "n! / r!(n - r)!"
+        },
+        {
+          "id": "C",
+          "text": "n + r"
+        },
+        {
+          "id": "D",
+          "text": "n - r"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Permutation counts arrangements where order matters: nPr = n! / (n - r)!."
+    },
+    {
+      "id": "form5-permutation-combination-002",
+      "topicId": "form5-permutation-combination",
+      "topic": "Permutation and Combination",
+      "form": "Form 5",
+      "chapter": "Chapter 4",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "formula",
+      "question_type": "multiple_choice",
+      "question": "Which formula represents nCr?",
+      "options": [
+        {
+          "id": "A",
+          "text": "n! / (n - r)!"
+        },
+        {
+          "id": "B",
+          "text": "n! / r!(n - r)!"
+        },
+        {
+          "id": "C",
+          "text": "r! / n!"
+        },
+        {
+          "id": "D",
+          "text": "n!r!"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Combination counts selections where order does not matter."
+    },
+    {
+      "id": "form5-permutation-combination-003",
+      "topicId": "form5-permutation-combination",
+      "topic": "Permutation and Combination",
+      "form": "Form 5",
+      "chapter": "Chapter 4",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "calculation",
+      "question_type": "multiple_choice",
+      "question": "Number of ways to choose 2 students from 5 is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "15"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "5C2 = 5! / (2!3!) = 10."
+    },
+    {
+      "id": "form5-permutation-combination-004",
+      "topicId": "form5-permutation-combination",
+      "topic": "Permutation and Combination",
+      "form": "Form 5",
+      "chapter": "Chapter 4",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "Permutation is used when:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Order matters"
+        },
+        {
+          "id": "B",
+          "text": "Order does not matter"
+        },
+        {
+          "id": "C",
+          "text": "Only one item exists"
+        },
+        {
+          "id": "D",
+          "text": "No arrangement is needed"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Permutation counts different arrangements, so order matters."
+    },
+    {
+      "id": "form5-permutation-combination-005",
+      "topicId": "form5-permutation-combination",
+      "topic": "Permutation and Combination",
+      "form": "Form 5",
+      "chapter": "Chapter 4",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "Combination is used when:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Order matters"
+        },
+        {
+          "id": "B",
+          "text": "Order does not matter"
+        },
+        {
+          "id": "C",
+          "text": "Objects are always repeated"
+        },
+        {
+          "id": "D",
+          "text": "Only letters are used"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Combination counts selections, so order does not matter."
+    },
+    {
+      "id": "form5-permutation-combination-006",
+      "topicId": "form5-permutation-combination",
+      "topic": "Permutation and Combination",
+      "form": "Form 5",
+      "chapter": "Chapter 4",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "calculation",
+      "question_type": "multiple_choice",
+      "question": "How many ways can 3 different books be arranged in a row?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "6"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The number of arrangements is 3! = 6."
+    },
+    {
+      "id": "form5-probability-distribution-001",
+      "topicId": "form5-probability-distribution",
+      "topic": "Probability Distribution",
+      "form": "Form 5",
+      "chapter": "Chapter 5",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "For a probability distribution, the sum of all probabilities must be:",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "0.5"
+        },
+        {
+          "id": "C",
+          "text": "1"
+        },
+        {
+          "id": "D",
+          "text": "2"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "All probabilities in a complete distribution must add up to 1."
+    },
+    {
+      "id": "form5-probability-distribution-002",
+      "topicId": "form5-probability-distribution",
+      "topic": "Probability Distribution",
+      "form": "Form 5",
+      "chapter": "Chapter 5",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "notation",
+      "question_type": "multiple_choice",
+      "question": "What does P(X = x) represent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The probability that random variable X takes value x"
+        },
+        {
+          "id": "B",
+          "text": "The mean of X"
+        },
+        {
+          "id": "C",
+          "text": "The largest value of X"
+        },
+        {
+          "id": "D",
+          "text": "The variance of X"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "P(X = x) is the probability that X equals a particular value x."
+    },
+    {
+      "id": "form5-probability-distribution-003",
+      "topicId": "form5-probability-distribution",
+      "topic": "Probability Distribution",
+      "form": "Form 5",
+      "chapter": "Chapter 5",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "expected value",
+      "question_type": "multiple_choice",
+      "question": "Which expression gives the expected value E(X)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "ΣxP(X = x)"
+        },
+        {
+          "id": "B",
+          "text": "ΣP(X = x)"
+        },
+        {
+          "id": "C",
+          "text": "x + P(X = x)"
+        },
+        {
+          "id": "D",
+          "text": "x / P(X = x)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Expected value is the sum of each value multiplied by its probability."
+    },
+    {
+      "id": "form5-probability-distribution-004",
+      "topicId": "form5-probability-distribution",
+      "topic": "Probability Distribution",
+      "form": "Form 5",
+      "chapter": "Chapter 5",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "simple distribution",
+      "question_type": "multiple_choice",
+      "question": "For one fair coin toss, if X = number of heads, what is P(X = 1)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1/4"
+        },
+        {
+          "id": "C",
+          "text": "1/2"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "There is one head in one of the two equally likely outcomes, so P(X = 1) = 1/2."
+    },
+    {
+      "id": "form5-probability-distribution-005",
+      "topicId": "form5-probability-distribution",
+      "topic": "Probability Distribution",
+      "form": "Form 5",
+      "chapter": "Chapter 5",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "calculation",
+      "question_type": "multiple_choice",
+      "question": "If P(X=0)=0.2 and P(X=1)=0.5, find P(X=2) for a complete distribution.",
+      "options": [
+        {
+          "id": "A",
+          "text": "0.2"
+        },
+        {
+          "id": "B",
+          "text": "0.3"
+        },
+        {
+          "id": "C",
+          "text": "0.5"
+        },
+        {
+          "id": "D",
+          "text": "0.7"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "P(X=2) = 1 - 0.2 - 0.5 = 0.3."
+    },
+    {
+      "id": "form5-probability-distribution-006",
+      "topicId": "form5-probability-distribution",
+      "topic": "Probability Distribution",
+      "form": "Form 5",
+      "chapter": "Chapter 5",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "binomial",
+      "question_type": "multiple_choice",
+      "question": "For X ~ B(3, 0.5), find P(X = 0).",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/8"
+        },
+        {
+          "id": "B",
+          "text": "1/4"
+        },
+        {
+          "id": "C",
+          "text": "1/2"
+        },
+        {
+          "id": "D",
+          "text": "3/8"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "P(X=0) = (0.5)³ = 1/8."
+    },
+    {
+      "id": "form5-trigonometric-functions-001",
+      "topicId": "form5-trigonometric-functions",
+      "topic": "Trigonometric Functions",
+      "form": "Form 5",
+      "chapter": "Chapter 6",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "identity",
+      "question_type": "multiple_choice",
+      "question": "Which identity is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "sin²x + cos²x = 1"
+        },
+        {
+          "id": "B",
+          "text": "sin x + cos x = 1"
+        },
+        {
+          "id": "C",
+          "text": "tan x = sin x + cos x"
+        },
+        {
+          "id": "D",
+          "text": "cos²x - sin²x = 1 always"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The fundamental identity is sin²x + cos²x = 1."
+    },
+    {
+      "id": "form5-trigonometric-functions-002",
+      "topicId": "form5-trigonometric-functions",
+      "topic": "Trigonometric Functions",
+      "form": "Form 5",
+      "chapter": "Chapter 6",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "identity",
+      "question_type": "multiple_choice",
+      "question": "tan x is equal to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "sin x / cos x"
+        },
+        {
+          "id": "B",
+          "text": "cos x / sin x"
+        },
+        {
+          "id": "C",
+          "text": "sin x + cos x"
+        },
+        {
+          "id": "D",
+          "text": "1 / sin x"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "tan x = sin x / cos x."
+    },
+    {
+      "id": "form5-trigonometric-functions-003",
+      "topicId": "form5-trigonometric-functions",
+      "topic": "Trigonometric Functions",
+      "form": "Form 5",
+      "chapter": "Chapter 6",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "graph",
+      "question_type": "multiple_choice",
+      "question": "The period of y = sin x is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "90°"
+        },
+        {
+          "id": "B",
+          "text": "180°"
+        },
+        {
+          "id": "C",
+          "text": "270°"
+        },
+        {
+          "id": "D",
+          "text": "360°"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The sine function repeats every 360°."
+    },
+    {
+      "id": "form5-trigonometric-functions-004",
+      "topicId": "form5-trigonometric-functions",
+      "topic": "Trigonometric Functions",
+      "form": "Form 5",
+      "chapter": "Chapter 6",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "equation",
+      "question_type": "multiple_choice",
+      "question": "Solve sin x = 1/2 for 0° ≤ x ≤ 360°.",
+      "options": [
+        {
+          "id": "A",
+          "text": "30° only"
+        },
+        {
+          "id": "B",
+          "text": "150° only"
+        },
+        {
+          "id": "C",
+          "text": "30° and 150°"
+        },
+        {
+          "id": "D",
+          "text": "210° and 330°"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "sin x is positive in Quadrants I and II, so x = 30° and 150°."
+    },
+    {
+      "id": "form5-trigonometric-functions-005",
+      "topicId": "form5-trigonometric-functions",
+      "topic": "Trigonometric Functions",
+      "form": "Form 5",
+      "chapter": "Chapter 6",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "exact value",
+      "question_type": "multiple_choice",
+      "question": "What is cos 60°?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1/2"
+        },
+        {
+          "id": "C",
+          "text": "√2 / 2"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "cos 60° = 1/2."
+    },
+    {
+      "id": "form5-trigonometric-functions-006",
+      "topicId": "form5-trigonometric-functions",
+      "topic": "Trigonometric Functions",
+      "form": "Form 5",
+      "chapter": "Chapter 6",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "graph",
+      "question_type": "multiple_choice",
+      "question": "What is the amplitude of y = 3 sin x?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "360"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The amplitude is the absolute value of the coefficient of sin x, which is 3."
+    },
+    {
+      "id": "form5-linear-programming-001",
+      "topicId": "form5-linear-programming",
+      "topic": "Linear Programming",
+      "form": "Form 5",
+      "chapter": "Chapter 7",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "In linear programming, constraints are usually written as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inequalities"
+        },
+        {
+          "id": "B",
+          "text": "Only fractions"
+        },
+        {
+          "id": "C",
+          "text": "Only square roots"
+        },
+        {
+          "id": "D",
+          "text": "Only circles"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Constraints are normally inequalities such as x ≥ 0 or 2x + y ≤ 10."
+    },
+    {
+      "id": "form5-linear-programming-002",
+      "topicId": "form5-linear-programming",
+      "topic": "Linear Programming",
+      "form": "Form 5",
+      "chapter": "Chapter 7",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "The feasible region is the set of points that:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Satisfy all constraints"
+        },
+        {
+          "id": "B",
+          "text": "Satisfy no constraints"
+        },
+        {
+          "id": "C",
+          "text": "Have negative coordinates only"
+        },
+        {
+          "id": "D",
+          "text": "Are outside all lines"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The feasible region contains all points satisfying every constraint."
+    },
+    {
+      "id": "form5-linear-programming-003",
+      "topicId": "form5-linear-programming",
+      "topic": "Linear Programming",
+      "form": "Form 5",
+      "chapter": "Chapter 7",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "The objective function is used to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Maximise or minimise a quantity"
+        },
+        {
+          "id": "B",
+          "text": "Find a square root"
+        },
+        {
+          "id": "C",
+          "text": "Draw a circle"
+        },
+        {
+          "id": "D",
+          "text": "Calculate an index only"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The objective function represents the quantity to maximise or minimise."
+    },
+    {
+      "id": "form5-linear-programming-004",
+      "topicId": "form5-linear-programming",
+      "topic": "Linear Programming",
+      "form": "Form 5",
+      "chapter": "Chapter 7",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "constraints",
+      "question_type": "multiple_choice",
+      "question": "If x and y represent numbers of items, which constraints are usually required?",
+      "options": [
+        {
+          "id": "A",
+          "text": "x ≥ 0, y ≥ 0"
+        },
+        {
+          "id": "B",
+          "text": "x < 0, y < 0"
+        },
+        {
+          "id": "C",
+          "text": "x = y always"
+        },
+        {
+          "id": "D",
+          "text": "x + y = 0 always"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Quantities of items cannot be negative, so non-negative constraints are required."
+    },
+    {
+      "id": "form5-linear-programming-005",
+      "topicId": "form5-linear-programming",
+      "topic": "Linear Programming",
+      "form": "Form 5",
+      "chapter": "Chapter 7",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "calculation",
+      "question_type": "multiple_choice",
+      "question": "If P = 3x + 2y, find P at the point (4, 5).",
+      "options": [
+        {
+          "id": "A",
+          "text": "17"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "22"
+        },
+        {
+          "id": "D",
+          "text": "30"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "P = 3(4) + 2(5) = 22."
+    },
+    {
+      "id": "form5-linear-programming-006",
+      "topicId": "form5-linear-programming",
+      "topic": "Linear Programming",
+      "form": "Form 5",
+      "chapter": "Chapter 7",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "method",
+      "question_type": "multiple_choice",
+      "question": "The maximum or minimum value of a linear objective function usually occurs at:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A corner point of the feasible region"
+        },
+        {
+          "id": "B",
+          "text": "The middle of any line only"
+        },
+        {
+          "id": "C",
+          "text": "A random point outside the region"
+        },
+        {
+          "id": "D",
+          "text": "The origin only"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "For linear programming, optimum values are checked at vertices of the feasible region."
+    },
+    {
+      "id": "form5-kinematics-001",
+      "topicId": "form5-kinematics",
+      "topic": "Kinematics of Linear Motion",
+      "form": "Form 5",
+      "chapter": "Chapter 8",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "definition",
+      "question_type": "multiple_choice",
+      "question": "If s is displacement and t is time, velocity v is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "ds/dt"
+        },
+        {
+          "id": "B",
+          "text": "dt/ds"
+        },
+        {
+          "id": "C",
+          "text": "d²s/dt² only"
+        },
+        {
+          "id": "D",
+          "text": "s + t"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Velocity is the rate of change of displacement: v = ds/dt."
+    },
+    {
+      "id": "form5-kinematics-002",
+      "topicId": "form5-kinematics",
+      "topic": "Kinematics of Linear Motion",
+      "form": "Form 5",
+      "chapter": "Chapter 8",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "definition",
+      "question_type": "multiple_choice",
+      "question": "If v is velocity and t is time, acceleration a is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "dv/dt"
+        },
+        {
+          "id": "B",
+          "text": "dt/dv"
+        },
+        {
+          "id": "C",
+          "text": "v + t"
+        },
+        {
+          "id": "D",
+          "text": "s / t"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Acceleration is the rate of change of velocity: a = dv/dt."
+    },
+    {
+      "id": "form5-kinematics-003",
+      "topicId": "form5-kinematics",
+      "topic": "Kinematics of Linear Motion",
+      "form": "Form 5",
+      "chapter": "Chapter 8",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "calculation",
+      "question_type": "multiple_choice",
+      "question": "If s = t² + 3t, find v.",
+      "options": [
+        {
+          "id": "A",
+          "text": "t + 3"
+        },
+        {
+          "id": "B",
+          "text": "2t + 3"
+        },
+        {
+          "id": "C",
+          "text": "2t"
+        },
+        {
+          "id": "D",
+          "text": "t²"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "v = ds/dt = 2t + 3."
+    },
+    {
+      "id": "form5-kinematics-004",
+      "topicId": "form5-kinematics",
+      "topic": "Kinematics of Linear Motion",
+      "form": "Form 5",
+      "chapter": "Chapter 8",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "calculation",
+      "question_type": "multiple_choice",
+      "question": "If v = 6t, find acceleration a.",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "6"
+        },
+        {
+          "id": "D",
+          "text": "12t"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "a = dv/dt = 6."
+    },
+    {
+      "id": "form5-kinematics-005",
+      "topicId": "form5-kinematics",
+      "topic": "Kinematics of Linear Motion",
+      "form": "Form 5",
+      "chapter": "Chapter 8",
+      "subject": "Additional Mathematics",
+      "difficulty": "medium",
+      "skill": "concept",
+      "question_type": "multiple_choice",
+      "question": "Displacement can be found from velocity by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Differentiating velocity"
+        },
+        {
+          "id": "B",
+          "text": "Integrating velocity"
+        },
+        {
+          "id": "C",
+          "text": "Squaring velocity"
+        },
+        {
+          "id": "D",
+          "text": "Ignoring time"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Since v = ds/dt, displacement can be found by integrating velocity with respect to time."
+    },
+    {
+      "id": "form5-kinematics-006",
+      "topicId": "form5-kinematics",
+      "topic": "Kinematics of Linear Motion",
+      "form": "Form 5",
+      "chapter": "Chapter 8",
+      "subject": "Additional Mathematics",
+      "difficulty": "easy",
+      "skill": "interpretation",
+      "question_type": "multiple_choice",
+      "question": "An object is instantaneously at rest when:",
+      "options": [
+        {
+          "id": "A",
+          "text": "s = 0"
+        },
+        {
+          "id": "B",
+          "text": "v = 0"
+        },
+        {
+          "id": "C",
+          "text": "a = 0 always"
+        },
+        {
+          "id": "D",
+          "text": "t = 0 always"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "At rest means velocity is zero at that instant."
+    }
+  ]
+}
